@@ -1,0 +1,16 @@
+{
+  "ranch_name": "Green Valley Ranch",
+  "opening_balance": 5000.0,
+  "transactions": [
+    {
+      "kind": "expense",
+      "amount": 800.0,
+      "description": "Winter hay"
+    },
+    {
+      "kind": "income",
+      "amount": 3575.0,
+      "description": "Sold cow C-001"
+    }
+  ]
+}
